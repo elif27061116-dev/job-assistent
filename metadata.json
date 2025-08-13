@@ -1,0 +1,5 @@
+{
+  "name": "Job-Assistent: Anschreiben-Generator",
+  "description": "Eine Anwendung, um nach Jobs zu suchen und mit Hilfe von KI professionelle Anschreiben zu erstellen. Geben Sie einfach Ihren Namen ein, wählen Sie einen Job aus und lassen Sie die KI ein überzeugendes Anschreiben für Sie verfassen.",
+  "requestFramePermissions": []
+}
